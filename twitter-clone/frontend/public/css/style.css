@@ -1,0 +1,231 @@
+/* Twitter Clone Styles */
+body {
+    background-color: #f5f8fa;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.btn-primary {
+    background-color: #1DA1F2;
+    border-color: #1DA1F2;
+    border-radius: 50px;
+    padding: 8px 20px;
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    background-color: #0c85d0;
+    border-color: #0c85d0;
+}
+
+.btn-outline-primary {
+    border-color: #1DA1F2;
+    color: #1DA1F2;
+    border-radius: 50px;
+}
+
+.btn-outline-primary:hover {
+    background-color: #1DA1F2;
+    border-color: #1DA1F2;
+}
+
+.profile-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.large-profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid white;
+    object-fit: cover;
+}
+
+.tweet-card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.sidebar {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.nav-link {
+    color: #657786;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 30px;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background-color: #1DA1F2;
+    color: white;
+    text-decoration: none;
+}
+
+.profile-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 60px 0;
+}
+
+.stats-card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.comment-card {
+    border-left: 3px solid #1DA1F2;
+    margin-bottom: 15px;
+    padding: 15px;
+    background: white;
+    border-radius: 0 15px 15px 0;
+}
+
+.user-card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.tweet-form {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.tweet-form textarea {
+    border: none;
+    resize: none;
+    font-size: 16px;
+}
+
+.tweet-form textarea:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.tweet-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.tweet-actions .btn {
+    border-radius: 20px;
+    padding: 5px 15px;
+    font-size: 14px;
+}
+
+.tweet-actions .btn:hover {
+    transform: scale(1.05);
+}
+
+.tweet-content {
+    line-height: 1.6;
+}
+
+.tweet-meta {
+    font-size: 13px;
+    color: #657786;
+}
+
+.tweet-image {
+    max-width: 100%;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+
+.follow-btn {
+    border-radius: 50px;
+    padding: 8px 20px;
+}
+
+.search-form {
+    margin-bottom: 20px;
+}
+
+.trending-item {
+    padding: 15px 0;
+    border-bottom: 1px solid #e1e8ed;
+}
+
+.trending-item:last-child {
+    border-bottom: none;
+}
+
+.trending-hashtag {
+    font-weight: bold;
+    color: #1DA1F2;
+}
+
+.trending-count {
+    font-size: 13px;
+    color: #657786;
+}
+
+.login-container {
+    max-width: 400px;
+    margin: 100px auto;
+}
+
+.signup-container {
+    max-width: 500px;
+    margin: 50px auto;
+}
+
+.form-floating label {
+    color: #657786;
+}
+
+.alert-custom {
+    border-radius: 15px;
+    border: none;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        margin-bottom: 20px;
+    }
+    
+    .tweet-card {
+        margin-bottom: 15px;
+        padding: 15px;
+    }
+    
+    .profile-header {
+        padding: 40px 0;
+    }
+    
+    .large-profile-img {
+        width: 80px;
+        height: 80px;
+    }
+}
